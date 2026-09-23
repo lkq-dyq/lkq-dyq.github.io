@@ -17,6 +17,10 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
+# 不将 README 构建进站点（仅作仓库说明）
+exclude:
+  - README.md
+
 # minima 配置
 minima:
   social_links:

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "基于替代数据的信用白户信贷风险评估工具设计与实现"
-date: 2026-09-24
+date: 2026-09-23
 categories: [machine-learning, fintech]
 tags: [机器学习, 金融风控, 信用评分, WOE, 逻辑回归]
 ---
