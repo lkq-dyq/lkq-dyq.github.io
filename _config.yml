@@ -9,6 +9,9 @@ theme: minima
 markdown: kramdown
 highlighter: rouge
 
+# 允许发布"未来日期"文章（GitHub Pages 构建按 UTC，避免当天文章被漏发）
+future: true
+
 # 插件（GitHub Pages 原生支持）
 plugins:
   - jekyll-feed
