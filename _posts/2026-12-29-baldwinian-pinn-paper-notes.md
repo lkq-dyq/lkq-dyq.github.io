@@ -4,6 +4,7 @@ title: "论文精读：用 Baldwin 效应进化 PINN——把元学习从梯度�
 date: 2026-12-29
 categories: [paper-reading, scientific-ml]
 tags: [PINN, 元学习, Baldwin效应, 进化算法, CMA-ES, 论文笔记]
+math: true
 ---
 
 > 说明：这是**论文阅读笔记**，不是复现实验。内容基于 Wong 等人 *Evolutionary Optimization of Physics-Informed Neural Networks: Advancing Generalizability by the Baldwin Effect* 的全文中文翻译（原文与补充材料 PDF 同存本地），文中数字均引自论文；样例代码见 `https://github.com/chiuph/Baldwinian-PINN`。
